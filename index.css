@@ -1,0 +1,153 @@
+*{
+    box-sizing: border-box;
+}
+
+:root{
+   width: 100%;
+   height: 100%;
+   font-size: 16px; 
+
+   --primary-color:#0075ff;
+   --secondary-color:#24232b;
+   --white:#f0eff5;
+   --black:#131218;
+}
+
+body{
+    margin: 0;
+    width: 100%;
+    height: 100%;
+    background: var(--black);
+    color: var(--white);
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center
+}
+
+.container{
+    width: min(400px,90%);
+    padding: 1rem;
+}
+
+.container .app-title{
+    font-size: 1.3rem;
+    font-weight: 500;
+    opacity: .7;
+    letter-spacing: 1px;
+    text-align: center;
+}
+
+.container .box{
+    margin-top: 1.5rem;
+    padding: 1rem;
+    background-color: var(--secondary-color);
+    
+}
+
+
+
+
+.container .password-generated{
+    display: flex;
+    white-space: nowrap;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 20px;
+    gap: 1rem;
+    overflow: hidden;
+    position: relative;
+}
+
+.password-generated .copy-btn{
+    position: absolute;
+    top: 0;
+    right: 0;
+}
+
+.solar--copy-bold {
+  display: flex;
+  width: 1em;
+  height: 1em;
+  --svg: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='black' d='M15.24 2h-3.894c-1.764 0-3.162 0-4.255.148c-1.126.152-2.037.472-2.755 1.193c-.719.721-1.038 1.636-1.189 2.766C3 7.205 3 8.608 3 10.379v5.838c0 1.508.92 2.8 2.227 3.342c-.067-.91-.067-2.185-.067-3.247v-5.01c0-1.281 0-2.386.118-3.27c.127-.948.413-1.856 1.147-2.593s1.639-1.024 2.583-1.152c.88-.118 1.98-.118 3.257-.118h3.07c1.276 0 2.374 0 3.255.118A3.6 3.6 0 0 0 15.24 2'/%3E%3Cpath fill='black' d='M6.6 11.397c0-2.726 0-4.089.844-4.936c.843-.847 2.2-.847 4.916-.847h2.88c2.715 0 4.073 0 4.917.847S21 8.671 21 11.397v4.82c0 2.726 0 4.089-.843 4.936c-.844.847-2.202.847-4.917.847h-2.88c-2.715 0-4.073 0-4.916-.847c-.844-.847-.844-2.21-.844-4.936z'/%3E%3C/svg%3E");
+  background-color: currentColor;
+  -webkit-mask-image: var(--svg);
+  mask-image: var(--svg);
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-size: 100% 100%;
+  mask-size: 100% 100%;
+  font-size: 1.2rem;
+  cursor: pointer;
+  color: var(--primary-color);
+  margin-top: 10px;
+
+}
+
+
+
+.solar--copy-bold:hover { transform: scale(1.1); }
+
+.copy-btn {
+  border: none;
+  background: none;
+  outline: none;
+  color: var(--primary-color);
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+#generation {
+  width: 100%;
+  padding: 1rem;
+  border-radius: 0.75rem;
+  border: none;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 1rem;
+  transition: opacity 0.2s;
+}
+
+#generation:hover { opacity: 0.9; }
+
+input[type='checkbox']{
+    margin-top: 20px;
+}
+#generatedpassword{
+    font-weight: bold;
+    overflow-wrap: break-word;
+    max-width: 80%;
+    max-width: 80%;
+
+}
+
+.container .password-settings{
+    display: flex;
+    flex-direction: column;
+    gap: .5em;
+}
+
+.password-settings .char-length-value{
+    font-size: 1.5em;
+    color: var(--primary-color);
+    font-weight: bold;
+}
+
+#charlengthinput{
+    width: 100%;
+    height: 1em;
+    margin-top: .75em;
+    cursor: pointer;
+}
+
+.generate-btn{
+    padding: .75rem;
+    margin-top: 1rem;
+    font-weight: 600;
+    font-size: 15px;
+    color: var(--white);
+    background-color: var(--primary-color);
+    text-transform: uppercase;
+    vertical-align: middle;
+}

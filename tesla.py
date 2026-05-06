@@ -1,1 +1,0 @@
-print("salut.Hbd a toi")

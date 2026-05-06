@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Generateur de mot de passe</title>
+    <link rel="stylesheet" href="https://icon-sets.iconify.design/?query=copy" >
+<link rel="stylesheet" href="index2.css">
+
+
+</head>
+<body>
+    <div class="container">
+        <h1 class="app-title">Generateur de mot de passe </h1>
+
+        <div class="box psssword-generated">
+            <div class="" id="generatedpassword">PTx14PT</div>
+            <button class="copy-btn" title="copy to clipboard">
+                <span class="solar--copy-bold"></span>
+            </button>
+
+        </div>
+
+        <form action="" method="post" class="box password-settings">
+            <div class=" input-row">
+                <label for="charlength">Nombre de caracteres</label>
+                <span id="charlengthspan" class="char-length-value">0</span>
+                <input type="range" name="charlengthinput" id="charlengthinput" oninput="charlengthchange(this.value);" value="8" max="50">
+                
+            </div>
+            <div class=" input-row">
+                <input type="checkbox" checked name="includeupper" id="includeupper">
+                <label for="includeupper">Inclure les lettres</label>
+
+            </div>
+            <div class=" input-row">
+                <input type="checkbox"checked name="includelower" id="includelower">
+                <label for="includelower">Inclure les minuscules</label>
+
+            </div>
+            <div class=" input-row">
+                <input type="checkbox"checked name="includenumber" id="includenumber">
+                <label for="includenumber">Inclure les nombres</label>
+
+            </div>
+            <div class=" input-row">
+                <input type="checkbox" name="includesymbol" id="includesymbol">
+                <label for="includesymbol">Inclure les symboles</label>
+
+            </div>
+            <div class=" input-row">
+                <input type="checkbox" name="exclude" id="exclude">
+                <label for="exclude">exclure similaire(i,L,1,o,0)</label>
+
+            </div>
+
+            <button id="generation" class="generate-btn">Generer le mot de passe</button>
+        </form>
+    </div>
+
+    
+   <script src="mdp.js " defer></script>
+    
+</body>
+</html>
